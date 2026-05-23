@@ -1,0 +1,239 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    background-image: url("https://i.pinimg.com/webp/736x/1c/48/8b/1c488be03f0a3a3b3c3b56731da1e371.webp");
+    background-position: center;
+    background-size:cover;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    font-size: 5pc;
+    font-weight: bold;
+    margin: 20px 0 10px 0;
+    font-family:monospace ;
+}
+
+#slogan{
+    text-align: center;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+    font-size: small;
+    font-style: italic;
+}
+
+.navbar{
+    width: 100%;
+    min-height: 200px;
+
+    padding: 20px;
+
+    background-image: url("https://i.pinimg.com/736x/c3/54/ff/c354ffdb14e309e42d98f21d6a9d19ce.jpghttps://i.pinimg.com/736x/c3/54/ff/c354ffdb14e309e42d98f21d6a9d19ce.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.prenav{
+    display: grid;
+    grid-template-columns:
+    repeat(4,1fr);
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.prenav a{
+    display: block;
+    text-align: center;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    color: whitesmoke;
+    text-decoration: none;
+    padding: 15px 0;
+    transition: 0.3s ease;
+}
+
+.prenav a:hover{
+    color: #00ffd5;
+    transform: translateY(-2px);
+}
+
+.search {
+    width: 100%;
+    padding: 30px;
+}
+
+input[type="search"]{
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    border-radius: 30px;
+    border: 1px solid #ccc;
+    outline: none;
+    color: #760b0b;
+    transition: 0.3s ease-in-out;
+}
+
+.search input:hover{
+    transition: 0.5s;
+    transform: scale(1.04);
+}
+h2{
+    text-align: center;
+    font-size: 1.1pc;
+    font-weight: bold;
+    margin: 30px 0;
+    font-family: monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #000000;
+}
+h3{
+    text-align: center;
+    font-size: 1.2pc;
+    font-weight: bold;
+    margin: 30px 0;
+    font-family: monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+}
+
+
+.header {
+    background-image: url("https://i.pinimg.com/webp/1200x/89/a8/12/89a812fe246ffafd8fc0ee8c88512470.webp");
+    padding: 20px;
+    text-align: center;
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(255, 0, 0, 0.9),
+                0 0 40px rgba(0, 0, 255, 0.9);
+    transition: 0.4s;
+}
+.header:hover{
+    transform: scale(1.06);
+    transition: 0.4s ease-in-out;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.product{
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 15px;
+    background: rgb(222, 222, 222);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.product:hover{
+    transform: translateY(-5px);
+    box-shadow:0 25px 25px rgba(217, 0, 0, 0.2);
+    color: #f12323;
+}
+
+.product img{
+
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.price{
+    font-weight: bold;
+    color: #800606;
+    margin: 10px 0;
+    transition: 0.5s ease-in-out;
+}
+.price:hover{
+    transform: scale(1.2);
+    transition: 0.5s;
+}
+
+.product button{
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: black;
+    color: white;
+    transition: 0.3s;
+}
+
+.product button:hover{
+    background: #00ffd5;
+    color: black;
+}
+
+.footer{
+    background-color: black;
+    color: aliceblue;
+    width: 100%;
+    padding: 40px 20px;
+    border-top: 1px solid #333;
+
+}
+
+#namefooter{
+    display:flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.footer ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+}
+
+.footer ul li{
+    min-width: 80px;
+}
+
+.footer ul li a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 0.75rem;
+
+}
+
+.footer ul li a:hover{
+    color: #00ffd5;
+}
+
+.footer p{
+
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.7rem;
+    color: #aaa;
+}
