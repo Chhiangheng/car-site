@@ -185,7 +185,7 @@ h3{
 }
 
 .product button:hover{
-    background: #00ffd5;
+    background: #101413;
     color: black;
 }
 
@@ -236,4 +236,37 @@ h3{
     text-align: center;
     font-size: 0.7rem;
     color: #aaa;
+}
+
+.scroller{
+    width: max-content;
+    overflow: hidden;
+    animation: scroll var(-- _ animation-duration, 100s) 
+    var(--_ aimation-direction, forwards) 
+    linear infinite;
+}
+
+.scroller-img{
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    animation: scrollRight 20s linear infinite;
+    mask: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    align-items: center;
+    padding: 20px;
+}
+
+.scroller-img img{
+    width: 150px;
+    height: max-content;
+    object-fit: cover;
+    flex-shrink: auto;
+    margin: 1.5rem auto;
+    flex-wrap: nowrap;
+}
+
+@keyframes scrollRight{
+    to{
+        transform: translate(calc(-50% - 0.5rem));
+    }
 }
